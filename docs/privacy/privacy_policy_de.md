@@ -1,7 +1,7 @@
 # Datenschutzerklärung für die App "KcalSync" und diese Website
 
 ### Präambel
-Mit der folgenden Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrer personenbezogenen Daten (nachfolgend auch kurz als "Daten" bezeichnet) wir zu welchen Zwecken und in welchem Umfang im Rahmen der Bereitstellung unserer Applikation verarbeiten. Die verwendeten Begriffe sind nicht geschlechtsspezifisch. Stand: 26. November 2026
+Mit der folgenden Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrer personenbezogenen Daten (nachfolgend auch kurz als "Daten" bezeichnet) wir zu welchen Zwecken und in welchem Umfang im Rahmen der Bereitstellung unserer Applikation verarbeiten. Die verwendeten Begriffe sind nicht geschlechtsspezifisch. Stand: 29. November 2026
 
 ### Inhaltsübersicht
 •   Präambel
@@ -100,7 +100,7 @@ Bei den einzelnen Diensteanbietern informieren wir Sie darüber, auf welcher Gru
 
 Übersicht der Empfänger:
 •   GitHub (Auslieferung dieser Website und der Rechtstexte): GitHub B.V. (Niederlande) und GitHub, Inc. (USA). Übermittlung in die USA; Grundlage: DPF, ergänzend Standardvertragsklauseln nach Angabe des Anbieters.
-•   Google (Anmeldung, Datenbank in Frankfurt am Main, Serverfunktionen, Bildspeicher, Absturzberichte, KI-Auswertung mit Gemini): Google Ireland Limited (Irland) und Google LLC (USA). Übermittlung in die USA möglich; Grundlage: DPF sowie Standardvertragsklauseln als Bestandteil des Auftragsverarbeitungsvertrags. Die Datenbank und die meisten Serverfunktionen liegen in Frankfurt am Main. Zwei Bausteine laufen technisch in den USA (Region us-central1): der Auslöser, der beim Löschen eines Kontos aufräumt (dabei werden Ihre Kontokennung und die zu löschenden Angaben verarbeitet), und die Erweiterung für den E-Mail-Versand (dabei werden die Nachricht und die Adressen verarbeitet). Gespeichert werden die Daten in beiden Fällen in Frankfurt.
+•   Google (Anmeldung, Datenbank in Frankfurt am Main, Serverfunktionen, Bildspeicher, Absturzberichte, KI-Auswertung mit Gemini): Google Ireland Limited (Irland) und Google LLC (USA). Übermittlung in die USA möglich; Grundlage: DPF sowie Standardvertragsklauseln als Bestandteil des Auftragsverarbeitungsvertrags. Die Datenbank und die Serverfunktionen liegen in Frankfurt am Main, auch der Auslöser, der beim Löschen eines Kontos aufräumt. Ein Baustein läuft technisch in den USA (Region us-central1): die Erweiterung für den E-Mail-Versand (dabei werden die Nachricht und die Adressen verarbeitet). Gespeichert werden die Daten auch in diesem Fall in Frankfurt.
 •   Apple (Anmeldung mit Apple, App Store): Apple Distribution International Limited (Irland) und Apple Inc. (USA). Grundlage: Standardvertragsklauseln, die Apple nach eigener Angabe verwendet.
 •   Facebook, Instagram, TikTok und YouTube (unsere Profile unter dem Namen „Teuvex“): Meta Platforms Ireland Limited, TikTok Technology Limited und Google Ireland Limited. Die Anbieter verarbeiten die Daten der Besucher unserer Profile regelmäßig auch außerhalb der EU; Grundlage und Einzelheiten ergeben sich aus ihren Datenschutzerklärungen (siehe Abschnitt „Präsenzen in sozialen Netzwerken“).
 •   Open Food Facts (Produktsuche und Produktbilder): Frankreich; keine Übermittlung in ein Drittland.

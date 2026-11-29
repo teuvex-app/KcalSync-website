@@ -1,7 +1,7 @@
 # Privacy Policy for the "KcalSync" app and this website
 
 ### Preamble
-With the following privacy policy, we would like to inform you about the types of your personal data (hereinafter also referred to as "data") we process, for what purposes, and to what extent in the context of providing our application. The terms used are not gender-specific. As of: November 26, 2026
+With the following privacy policy, we would like to inform you about the types of your personal data (hereinafter also referred to as "data") we process, for what purposes, and to what extent in the context of providing our application. The terms used are not gender-specific. As of: November 29, 2026
 
 ### Table of Contents
 •   Preamble
@@ -100,7 +100,7 @@ For the individual service providers, we inform you of the basis on which the tr
 
 Overview of recipients:
 •   GitHub (delivery of this website and the legal texts): GitHub B.V. (Netherlands) and GitHub, Inc. (USA). Transfer to the USA; basis: DPF, supplemented by standard contractual clauses according to the provider.
-•   Google (login, database in Frankfurt am Main, server functions, image storage, crash reports, AI analysis with Gemini): Google Ireland Limited (Ireland) and Google LLC (USA). Transfer to the USA possible; basis: DPF and standard contractual clauses as part of the data processing agreement. The database and most server functions are in Frankfurt am Main. Two components technically run in the USA (region us-central1): the trigger that cleans up when an account is deleted (it processes your account identifier and the data to be deleted) and the extension for sending email (it processes the message and the addresses). In both cases the data is stored in Frankfurt.
+•   Google (login, database in Frankfurt am Main, server functions, image storage, crash reports, AI analysis with Gemini): Google Ireland Limited (Ireland) and Google LLC (USA). Transfer to the USA possible; basis: DPF and standard contractual clauses as part of the data processing agreement. The database and the server functions are in Frankfurt am Main, including the trigger that cleans up when an account is deleted. One component technically runs in the USA (region us-central1): the extension for sending email (it processes the message and the addresses). Even then, the data is stored in Frankfurt.
 •   Apple (Sign in with Apple, App Store): Apple Distribution International Limited (Ireland) and Apple Inc. (USA). Basis: standard contractual clauses, which Apple states that it uses.
 •   Facebook, Instagram, TikTok and YouTube (our profiles under the name "Teuvex"): Meta Platforms Ireland Limited, TikTok Technology Limited and Google Ireland Limited. The providers regularly also process the data of visitors to our profiles outside the EU; the basis and details are set out in their privacy policies (see the section "Presence in Social Networks").
 •   Open Food Facts (product search and product images): France; no transfer to a third country.
