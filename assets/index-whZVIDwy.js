@@ -2660,7 +2660,7 @@ Halte die Taste gedrückt: Es öffnet sich ein Pop-up mit den Sonderbuchstaben d
 
 ## Was ist Wisch-Schreiben?
 
-Im QWERTZ-Modus setzt du den Finger auf den ersten Buchstaben und gleitest, ohne abzusetzen, über die weiteren Buchstaben des Wortes. Beim Loslassen erscheint das beste Wort, in der Leiste stehen bis zu fünf Vorschläge. Die Leertaste bestätigt das Wort. Wisch-Schreiben gibt es für Sprachen mit lateinischer Schrift und gehört zur Vollversion; in der Testphase ist es frei. Wörter, die sich nur durch Umlaut oder einen doppelten Buchstaben unterscheiden (schon/schön, den/denn), haben denselben Weg und stehen in der Leiste nebeneinander.
+Im QWERTZ-Modus setzt du den Finger auf den ersten Buchstaben und gleitest, ohne abzusetzen, über die weiteren Buchstaben des Wortes. Beim Loslassen steht das beste Wort sofort im Textfeld, in der Leiste stehen bis zu fünf Vorschläge. Tippst du einen anderen Vorschlag an, ersetzt er das Wort. Die Leertaste bestätigt das Wort, ein weiterer Wisch schließt es mit einem Leerzeichen ab, und ⌫ verwirft das frisch gewischte Wort. Wisch-Schreiben gibt es für Sprachen mit lateinischer Schrift und gehört zur Vollversion; in der Testphase ist es frei. Wörter, die sich nur durch Umlaut oder einen doppelten Buchstaben unterscheiden (schon/schön, den/denn), haben denselben Weg und stehen in der Leiste nebeneinander.
 
 ## Welche Sprachen unterstützt Tsimply9?
 
@@ -2737,7 +2737,7 @@ Hold the key: a pop-up opens with the special letters of your keyboard language.
 
 ## What is glide typing?
 
-In QWERTZ mode you put your finger on the first letter and glide over the remaining letters of the word without lifting. When you let go, the best word appears and the bar shows up to five suggestions. The space key confirms the word. Glide typing works for languages with Latin script and is part of the full version; it is free during the trial. Words that differ only by an umlaut or a double letter (schon/schön, den/denn) share the same path and appear next to each other in the bar.
+In QWERTZ mode you put your finger on the first letter and glide over the remaining letters of the word without lifting. When you let go, the best word appears in the text field right away and the bar shows up to five suggestions. Tapping a different suggestion replaces the word. The space key confirms the word, another glide closes it with a space, and ⌫ discards the word you just glided. Glide typing works for languages with Latin script and is part of the full version; it is free during the trial. Words that differ only by an umlaut or a double letter (schon/schön, den/denn) share the same path and appear next to each other in the bar.
 
 ## Which languages does Tsimply9 support?
 
