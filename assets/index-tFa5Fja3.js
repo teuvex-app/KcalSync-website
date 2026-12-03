@@ -2786,7 +2786,7 @@ The manual is inside the app under Settings → System & Info → Manual (8 chap
 
 Mit dieser Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrer personenbezogenen Daten (nachfolgend auch kurz als "Daten" bezeichnet) wir zu welchen Zwecken und in welchem Umfang im Rahmen der Bereitstellung der App MerkBar verarbeiten. Die verwendeten Begriffe sind nicht geschlechtsspezifisch.
 
-Stand: 27. November 2026
+Stand: 3. Dezember 2026
 
 ### Verantwortlicher
 
@@ -2985,7 +2985,7 @@ Beim Herunterladen der App über den Apple App Store (Apple Distribution Interna
 Die App prüft beim Start - höchstens einmal alle 20 Stunden -, ob es im Store eine neuere Version von MerkBar gibt, und weist Sie darauf hin. Das geschieht automatisch, auch ohne Konto, lässt sich aber in der App unter Einstellungen → Daten → "Nach Updates suchen" ausschalten; dann fragt die App nicht im Store nach. Es werden keine Inhalte, keine Kontodaten und keine Werbe- oder Gerätekennungen übertragen.
 
 •   Android: Die App nutzt die Update-Funktion von Google Play. Sie funktioniert nur, wenn MerkBar über Google Play installiert wurde. Google erhält dabei technisch bedingt Ihre IP-Adresse, die Kennung der App (Paketname), die installierte Versionsnummer und den Zeitpunkt der Anfrage. Wenn Sie "Aktualisieren" tippen, lädt Google Play die neue Version im Hintergrund; vor dem Neustart zur Installation fragt die App Sie.
-•   iPhone: Die App ruft die öffentliche Suche des Apple App Store (itunes.apple.com) ab, mit der Kennung der App (com.nemoris) und einem Ländercode, der aus der Spracheinstellung Ihres Geräts abgeleitet wird, und vergleicht die dort genannte Version mit der installierten. Apple erhält dabei technisch bedingt Ihre IP-Adresse und den Zeitpunkt der Anfrage. Wenn Sie "Aktualisieren" tippen, öffnet sich die Seite von MerkBar im App Store; die Aktualisierung selbst führt der App Store durch.
+•   iPhone: Die App ruft die öffentliche Suche des Apple App Store (itunes.apple.com) ab, mit der Kennung der App und einem Ländercode, der aus der Spracheinstellung Ihres Geräts abgeleitet wird, und vergleicht die dort genannte Version mit der installierten. Apple erhält dabei technisch bedingt Ihre IP-Adresse und den Zeitpunkt der Anfrage. Wenn Sie "Aktualisieren" tippen, öffnet sich die Seite von MerkBar im App Store; die Aktualisierung selbst führt der App Store durch.
 •   Auf Ihrem Gerät merkt sich die App nur, wann sie zuletzt nachgefragt hat und ob Sie bei einer Version "Später" gewählt haben.
 •   Dienstanbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland (Android) bzw. Apple Distribution International Limited, Hollyhill Industrial Estate, Hollyhill, Cork, T23 YK84, Irland (iPhone); es gelten deren Datenschutzbestimmungen.
 •   Rechtsgrundlage: Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f DSGVO) daran, dass Sie von Verbesserungen und Sicherheitsupdates erfahren.
@@ -3066,7 +3066,7 @@ Grundlage dieses Textes: Datenschutz-Generator.de von Dr. Thomas Schwenke (koste
 
 With this privacy policy we would like to inform you which types of your personal data (hereinafter also "data") we process, for which purposes and to what extent, in the course of providing the app MerkBar. The terms used are not gender-specific.
 
-Last updated: 27 November 2026
+Last updated: 3 December 2026
 
 ### Controller
 
@@ -3265,7 +3265,7 @@ When downloading the app via the Apple App Store (Apple Distribution Internation
 When the app starts - at most once every 20 hours - it checks whether the store has a newer version of MerkBar and tells you about it. This happens automatically, also without an account, but you can turn it off in the app under Settings → Data → "Check for updates"; the app then does not ask the store. No content, no account data and no advertising or device identifiers are transmitted.
 
 •   Android: The app uses the update function of Google Play. It only works if MerkBar was installed through Google Play. For technical reasons Google receives your IP address, the identifier of the app (package name), the installed version number and the time of the request. If you tap "Update", Google Play downloads the new version in the background; the app asks you before restarting to install it.
-•   iPhone: The app queries the public search of the Apple App Store (itunes.apple.com) with the identifier of the app (com.nemoris) and a country code derived from the language setting of your device, and compares the version listed there with the installed one. For technical reasons Apple receives your IP address and the time of the request. If you tap "Update", the MerkBar page in the App Store opens; the App Store itself performs the update.
+•   iPhone: The app queries the public search of the Apple App Store (itunes.apple.com) with the identifier of the app and a country code derived from the language setting of your device, and compares the version listed there with the installed one. For technical reasons Apple receives your IP address and the time of the request. If you tap "Update", the MerkBar page in the App Store opens; the App Store itself performs the update.
 •   On your device the app only remembers when it last asked and whether you chose "Later" for a version.
 •   Service providers: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland (Android) or Apple Distribution International Limited, Hollyhill Industrial Estate, Hollyhill, Cork, T23 YK84, Ireland (iPhone); their privacy policies apply.
 •   Legal basis: Legitimate interests (Art. 6 (1) sentence 1 lit. f GDPR) in you learning about improvements and security updates.
