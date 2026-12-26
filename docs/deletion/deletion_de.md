@@ -32,7 +32,9 @@ Wir bearbeiten deine Anfrage unverzüglich, spätestens innerhalb eines Monats (
 
 Möchtest du dein Konto behalten, aber neu anfangen, geht das teilweise: in der App unter **Einstellungen → Gefahrenzone → Alle App-Daten löschen**.
 
-Dieser Vorgang wirkt **nur auf dem Gerät**, auf dem du ihn auslöst. Endgültig gelöscht werden dein Ernährungstagebuch, dein Gewichtsverlauf, dein Profil mit Alter, Gewicht, Größe und Geschlecht, deine Speisekammer, die Laden-Produkte, die du auf diesem Gerät erfasst hast, und deine Einstellungen — diese Daten liegen ausschließlich auf dem Gerät. Hast du ein Laden-Produkt mit der Community geteilt, bleibt diese geteilte Kopie bestehen (siehe unten).
+Dieser Vorgang wirkt **nur auf dem Gerät**, auf dem du ihn auslöst. Endgültig gelöscht werden dein Ernährungstagebuch, deine Aktivitäten, dein Gewichtsverlauf, deine Trainingsdaten, die Summen deiner Einkäufe, dein Profil mit Alter, Gewicht, Größe und Geschlecht, deine Speisekammer, die Laden-Produkte, die du auf diesem Gerät erfasst hast, und deine Einstellungen — diese Daten liegen ausschließlich auf dem Gerät. Hast du ein Laden-Produkt mit der Community geteilt, bleibt diese geteilte Kopie bestehen (siehe unten). War auf dem Gerät schon ein anderes Konto angemeldet, werden auch dessen zur Seite gelegte Daten gelöscht.
+
+Möchtest du nur deine Trainingsdaten löschen, widerrufe in den **Einstellungen** unter **Datenschutz & Einwilligungen** die Einwilligung für das Training.
 
 Nicht gelöscht werden:
 
@@ -50,11 +52,13 @@ Die auf dem Gerät gelöschten Daten lassen sich nicht zurückholen. Hast du die
 - Dein Anmeldekonto und deine E-Mail-Adresse
 - Dein Profil: Anzeigename, Stadt und Profilbild (Cloud) sowie Alter, Geschlecht, Körpergröße, Gewicht und Ziele (nur auf deinem Gerät)
 - Dein Ernährungstagebuch mit allen erfassten Mahlzeiten und Nährwerten (nur auf deinem Gerät)
+- Deine Aktivitäten und deine Trainingsdaten: Pläne, Trainings und Notizen (nur auf deinem Gerät)
+- Die Summen deiner Einkäufe und die Liste deiner gelöschten Laden-Artikel (nur auf deinem Gerät)
 - Deine Vorratsdaten (nur auf deinem Gerät)
-- Der Zeitpunkt deiner letzten Nutzung, dein Premium-Freischaltvermerk und die Zähler und Vermerke zu deinem Konto (KI-Nutzung, Rückmeldungen, Meldungen, Aktionscodes, Willkommens-E-Mail, Zuordnung deines Kaufnachweises)
+- Der Zeitpunkt deiner letzten Nutzung, dein Premium-Freischaltvermerk und die Zähler und Vermerke zu deinem Konto (KI-Nutzung, Rückmeldungen, Meldungen, Aktionscodes, Willkommens-E-Mail, Zuordnung deines Kaufnachweises, Nachweise deiner Einwilligungen)
 - Deine Mitgliedschaft im Haushalt
 
-**Wo diese Daten liegen.** Konto, Profil, Haushaltszugehörigkeit und der Premium-Vermerk liegen in der Cloud; die löschen wir in jedem Fall. Dein Ernährungstagebuch, dein Gewichtsverlauf, dein Profil mit Alter, Gewicht, Größe und Geschlecht, deine Speisekammer und deine Einstellungen liegen dagegen allein auf deinem Gerät. Löschst du dein Konto **in der App**, werden sie dabei mitentfernt. Bittest du uns **per E-Mail** um die Löschung, können wir sie nicht erreichen – sie bleiben auf deinem Gerät, bis du die App deinstallierst.
+**Wo diese Daten liegen.** Konto, Profil, Haushaltszugehörigkeit und der Premium-Vermerk liegen in der Cloud; die löschen wir in jedem Fall. Dein Ernährungstagebuch, deine Aktivitäten, dein Gewichtsverlauf, deine Trainingsdaten, die Summen deiner Einkäufe, dein Profil mit Alter, Gewicht, Größe und Geschlecht, deine Speisekammer und deine Einstellungen liegen dagegen allein auf deinem Gerät. Löschst du dein Konto **in der App**, werden sie dabei mitentfernt. Bittest du uns **per E-Mail** um die Löschung, können wir sie nicht erreichen – sie bleiben auf deinem Gerät, bis du die App deinstallierst.
 
 ### Was mit deinem Haushalt passiert
 

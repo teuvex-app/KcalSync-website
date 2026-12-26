@@ -32,7 +32,9 @@ We will act on your request without undue delay and at the latest within one mon
 
 If you would like to keep your account but start fresh, you can do so in part: in the app under **Settings → Danger zone → Delete all app data**.
 
-This takes effect **on that device only**. Permanently deleted are your nutrition diary, your weight history, your profile with age, weight, height and sex, your pantry, the store products you entered on this device and your settings — this data exists on the device alone. If you shared a store product with the community, that shared copy remains (see below).
+This takes effect **on that device only**. Permanently deleted are your nutrition diary, your activities, your weight history, your training data, the totals of your shopping, your profile with age, weight, height and sex, your pantry, the store products you entered on this device and your settings — this data exists on the device alone. If you shared a store product with the community, that shared copy remains (see below). If another account was signed in on the device before, its data set aside there is deleted too.
+
+If you only want to delete your training data, withdraw the consent for training in the **settings** under **Privacy & consents**.
 
 Not deleted:
 
@@ -50,11 +52,13 @@ The data deleted on the device cannot be recovered. If you have switched on your
 - Your sign-in account and your email address
 - Your profile: display name, city and profile picture (cloud) as well as age, sex, height, weight and goals (on your device only)
 - Your nutrition diary with every meal and nutritional value recorded (on your device only)
+- Your activities and your training data: plans, workouts and notes (on your device only)
+- The totals of your shopping and the list of store items you deleted (on your device only)
 - Your pantry data (on your device only)
-- The time of your last use, your Premium entitlement record and the counters and records kept for your account (AI use, feedback, reports, promotion codes, welcome email, assignment of your proof of purchase)
+- The time of your last use, your Premium entitlement record and the counters and records kept for your account (AI use, feedback, reports, promotion codes, welcome email, assignment of your proof of purchase, records of your consents)
 - Your household membership
 
-**Where this data is held.** Your account, your profile, your household membership and the Premium record are held in the cloud; we delete those in every case. Your nutrition diary, your weight history, your profile with age, weight, height and sex, your pantry and your settings, by contrast, exist on your device alone. If you delete your account **in the app**, they are removed along with it. If you ask us **by email** to delete it, we cannot reach them – they stay on your device until you uninstall the app.
+**Where this data is held.** Your account, your profile, your household membership and the Premium record are held in the cloud; we delete those in every case. Your nutrition diary, your activities, your weight history, your training data, the totals of your shopping, your profile with age, weight, height and sex, your pantry and your settings, by contrast, exist on your device alone. If you delete your account **in the app**, they are removed along with it. If you ask us **by email** to delete it, we cannot reach them – they stay on your device until you uninstall the app.
 
 ### What happens to your household
 

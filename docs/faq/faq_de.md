@@ -13,13 +13,16 @@ Ja. Das Tagebuch und alle Grundfunktionen bleiben dauerhaft kostenlos:
 - Kalorien- und Nährwerttracking
 - Einkaufslisten und Rezepte, auch gemeinsam im Haushalt
 - Vorratsverwaltung
+- Training: bis zu 2 Trainingspläne, Trainings mitschreiben und ein Überblick über deine letzten Wochen
 
-Die **KI-Funktionen** sind ohne Abo auf **drei Anfragen pro Tag** begrenzt, für alle Funktionen zusammen. Mit **Premium** sind es deutlich mehr. Dazu zählen Teller-Scan, Beleg-Scanner, Kühlschrank-Scan, Rezept-Extraktor, Produkterkennung per Foto, Rezeptvorschläge aus dem Vorrat, Angebotserkennung, KI-Einkaufszettel, Aktivitätsschätzung und der Sprachassistent. Der Grund für die Grenze ist einfach: Jede dieser Analysen läuft über einen kostenpflichtigen Dienst, den wir bezahlen. Eine Anfrage, die technisch scheitert, zählt nicht mit. Die kostenlosen Anfragen setzen sich täglich zurück (um Mitternacht UTC, bei uns zwischen 1 und 2 Uhr nachts).
+Die **KI-Funktionen** sind ohne Abo auf **drei Anfragen pro Tag** begrenzt, für alle Funktionen zusammen. Mit **Premium** sind es deutlich mehr. Dazu zählen Teller-Scan, Speisekarten-Scan, Beleg-Scanner, Kühlschrank-Scan, Rezepte aus Link oder Text, Produkterkennung per Foto, Rezeptvorschläge aus dem Vorrat, Angebotserkennung, KI-Einkaufszettel, Aktivitätsschätzung und der Sprachassistent. Der Grund für die Grenze ist einfach: Jede dieser Analysen läuft über einen kostenpflichtigen Dienst, den wir bezahlen. Eine Anfrage, die technisch scheitert, zählt nicht mit. Die kostenlosen Anfragen setzen sich täglich zurück (um Mitternacht UTC, bei uns zwischen 1 und 2 Uhr nachts).
 
 Mit **KcalSync Premium** bekommst du:
 
 - **80 statt 3 KI-Analysen pro Tag.** Ein Haushalt teilt sich zusammen höchstens 200.
 - **Ein Abo für bis zu 5 Personen** im selben Haushalt – dich eingerechnet. Jedes Mitglied hat eigene 80 Analysen am Tag.
+- **Rezepte per Foto einlesen.** Du fotografierst ein Rezept oder nimmst einen Screenshot, und die KI trägt die Zutaten ein. Ohne Premium holst du ein Rezept über einen Link oder tippst es ein.
+- **Mehr im Training:** 8 statt 2 Trainingspläne, Rekorde und Verlauf je Übung, Aufwärmsätze, Tipps zum Gewicht und eine Spalte mit deinem geschätzten Maximalgewicht (1RM).
 
 **Zum Ausprobieren:** Google Play (Android) und der Apple App Store (iPhone) bieten, solange dein Konto teilnehmen darf, ein kostenloses Probeabo an – mit allen KI-Funktionen und dem vollen Tageskontingent. Es läuft über den jeweiligen Store und **geht in das reguläre Abo über**, wenn du nicht vor Ablauf kündigst (Android: im Play Store, iPhone: in den Einstellungen unter deiner Apple-ID und „Abonnements“).
 
@@ -48,7 +51,7 @@ Dein Premium-Abonnement verwaltest du dort, wo du es abgeschlossen hast. Du kann
 
 ## 7. Werden meine Daten mit anderen Familienmitgliedern geteilt?
 
-Deine persönlichen Daten nicht. Dein Ernährungstagebuch, dein Körperverlauf und deine Kalorienziele liegen nur auf deinem Gerät und werden mit niemandem geteilt, auch nicht innerhalb eines Haushalts. Auch dein Profil mit Gewicht, Größe, Geschlecht, Geburtsdatum und Ernährungsform liegt nur auf deinem Gerät.
+Deine persönlichen Daten nicht. Dein Ernährungstagebuch, deine Aktivitäten, dein Körperverlauf, deine Kalorienziele, deine Trainingsdaten und die Summen deiner Einkäufe liegen nur auf deinem Gerät und werden mit niemandem geteilt, auch nicht innerhalb eines Haushalts. Auch dein Profil mit Gewicht, Größe, Geschlecht, Geburtsdatum und Ernährungsform liegt nur auf deinem Gerät.
 
 Geteilt werden im Familienmodus:
 
@@ -72,7 +75,7 @@ Ja. KcalSync wird kontinuierlich weiterentwickelt. Wir veröffentlichen regelmä
 
 ## 11. Was passiert mit meinem Tagebuch, wenn ich das Handy wechsle?
 
-Dein Ernährungstagebuch, dein Körperverlauf und deine Kalorienziele liegen nur auf deinem Gerät, nicht bei uns. Ob sie auf einem neuen Gerät wieder da sind, hängt von der Sicherung deines Telefons ab.
+Dein Ernährungstagebuch, deine Aktivitäten, dein Körperverlauf, deine Kalorienziele, deine Trainingsdaten, deine Speisekammer und die Summen deiner Einkäufe liegen nur auf deinem Gerät, nicht bei uns. Ob sie auf einem neuen Gerät wieder da sind, hängt von der Sicherung deines Telefons ab.
 
 - **Android:** Dein Telefon kann die Daten in deinem Google-Konto sichern und auf dem neuen Gerät zurückspielen. Das klappt nur, wenn die Sicherung in den Systemeinstellungen eingeschaltet ist und du eine Bildschirmsperre gesetzt hast (ab Android 9). Die Sicherung läuft etwa einmal am Tag; die letzten Einträge können fehlen.
 - **iPhone:** Wir können nicht zusagen, dass die Daten mitkommen. Prüfe deine iCloud-Sicherung.
@@ -81,7 +84,7 @@ Prüfe die Sicherung, bevor du das Gerät wechselst, die App entfernst oder auf 
 
 ## 12. Wie kann ich meine Daten sichern?
 
-Ernährungstagebuch, Körperverlauf und Kalorienziele liegen nur auf deinem Gerät. Sichern kannst du sie über die Sicherung deines Telefons. Eine eigene Export-Funktion gibt es in KcalSync derzeit nicht.
+Ernährungstagebuch, Aktivitäten, Körperverlauf, Kalorienziele, Trainingsdaten, Speisekammer und Einkaufssummen liegen nur auf deinem Gerät. Sichern kannst du sie über die Sicherung deines Telefons. Eine eigene Export-Funktion gibt es in KcalSync derzeit nicht.
 
 **Android**
 
@@ -123,3 +126,15 @@ Jeder, der auf dein Handy schaut, auch ohne Anmeldung in KcalSync. Kalorien und 
 - Die Angaben liegen nur auf deinem Gerät. Sie gehen nicht an uns oder an Dritte und sind nicht Teil der Gerätesicherung.
 - Namen und Profilbilder von Haushaltsmitgliedern zeigt das Widget nicht.
 - Wenn du den Schalter ausschaltest, werden die Angaben im Widget gelöscht. Dasselbe passiert bei **Alle App-Daten löschen** und **Konto löschen**.
+
+## 15. Was kann der Trainingsbereich?
+
+Er schlägt dir einen Trainingsplan vor, der zu deinem Ziel, deinen Tagen und deinen Geräten passt, oder du baust dir selbst einen. Beim Training trägst du Gewicht und Wiederholungen ein und siehst, was du beim letzten Mal geschafft hast.
+
+- Du schaltest ihn in den **Einstellungen** unter **Dein Fokus** ein. Vorher fragt die App nach deiner Einwilligung.
+- Deine Trainingsdaten liegen nur auf deinem Gerät.
+- Die Pläne sind allgemeine Anregungen und ersetzen keine Beratung durch Ärztinnen, Ärzte, Trainerinnen oder Trainer. Sprich bei Beschwerden, Verletzungen oder in der Schwangerschaft vorher mit einer Ärztin oder einem Arzt und brich bei Schmerzen ab.
+
+## 16. Kann KcalSync Trainings von meiner Uhr übernehmen?
+
+Ja, wenn deine Uhr sie an **Health Connect** (Android) oder **Apple Health** (iPhone) weitergibt. Tippe im Trainingsbereich auf **Uhr verbinden** und erlaube den Zugriff. Die App zeigt dir dann die Trainings der letzten sieben Tage, und du entscheidest bei jedem, ob du es übernimmst. KcalSync liest nur und schreibt nichts in diese Dienste.
