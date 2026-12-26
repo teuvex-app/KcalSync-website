@@ -13,13 +13,16 @@ Yes. The diary and all basic features stay free permanently:
 - Calorie and nutrient tracking
 - Shopping lists and recipes, shared within a household too
 - Pantry management
+- Training: up to 2 training plans, logging your workouts and an overview of your last weeks
 
-The **AI features** are limited to **three requests per day** without a subscription, shared by all features. **Premium** gives you far more. They are the plate scan, receipt scanner, fridge scan, recipe extractor, product recognition from a photo, recipe suggestions from your pantry, offer recognition, AI shopping list, activity estimation and the voice assistant. The reason for the limit is simple: every one of those analyses runs through a paid service that we pay for. A request that fails for technical reasons does not count. The free requests reset daily (at midnight UTC, which is between 1 and 2 a.m. in Germany).
+The **AI features** are limited to **three requests per day** without a subscription, shared by all features. **Premium** gives you far more. They are the plate scan, menu scan, receipt scanner, fridge scan, recipes from a link or text, product recognition from a photo, recipe suggestions from your pantry, offer recognition, AI shopping list, activity estimation and the voice assistant. The reason for the limit is simple: every one of those analyses runs through a paid service that we pay for. A request that fails for technical reasons does not count. The free requests reset daily (at midnight UTC, which is between 1 and 2 a.m. in Germany).
 
 **KcalSync Premium** gives you:
 
 - **80 instead of 3 AI analyses per day.** A household shares at most 200 between them.
 - **One subscription for up to 5 people** in the same household – including you. Each member has their own 80 analyses a day.
+- **Read in recipes from a photo.** You take a photo of a recipe or pick a screenshot, and the AI fills in the ingredients. Without Premium, you get a recipe from a link or type it in.
+- **More in training:** 8 instead of 2 training plans, records and history per exercise, warm-up sets, weight tips and a column with your estimated maximum weight (1RM).
 
 **To try it out:** As long as your account is eligible, Google Play (Android) and the Apple App Store (iPhone) offer a free trial subscription – with all AI features and the full daily allowance. It runs through the respective store and **turns into the regular subscription** unless you cancel before it ends (Android: in the Play Store, iPhone: in Settings under your Apple ID and “Subscriptions”).
 
@@ -48,7 +51,7 @@ You manage your Premium subscription where you took it out. You can change or ca
 
 ## 7. Are my personal data shared with other family members?
 
-Not your personal data. Your nutrition diary, your body history and your calorie goals are stored only on your device and are shared with no one, not even within a household. Your profile with weight, height, sex, date of birth and diet style is also stored only on your device.
+Not your personal data. Your nutrition diary, your activities, your body history, your calorie goals, your training data and the totals of your shopping are stored only on your device and are shared with no one, not even within a household. Your profile with weight, height, sex, date of birth and diet style is also stored only on your device.
 
 What is shared in Family Mode:
 
@@ -73,7 +76,7 @@ Yes. KcalSync is continuously being improved. We regularly release updates with 
 
 ## 11. What happens to my diary when I switch phones?
 
-Your nutrition diary, your body history and your calorie goals are stored only on your device, not with us. Whether they are there again on a new device depends on your phone's backup.
+Your nutrition diary, your activities, your body history, your calorie goals, your training data, your pantry and the totals of your shopping are stored only on your device, not with us. Whether they are there again on a new device depends on your phone's backup.
 
 - **Android:** Your phone can back up the data to your Google account and restore it on the new device. This only works if backup is switched on in the system settings and you have set a screen lock (Android 9 and later). The backup runs about once a day; your most recent entries may be missing.
 - **iPhone:** We cannot promise that the data comes along. Please check your iCloud backup.
@@ -82,7 +85,7 @@ Check the backup before you switch devices, remove the app or reset to factory s
 
 ## 12. How can I back up my data?
 
-Your nutrition diary, body history and calorie goals are stored only on your device. You can back them up through your phone's backup. KcalSync currently has no export function of its own.
+Your nutrition diary, activities, body history, calorie goals, training data, pantry and shopping totals are stored only on your device. You can back them up through your phone's backup. KcalSync currently has no export function of its own.
 
 **Android**
 
@@ -124,3 +127,15 @@ Anyone who looks at your phone, even without logging in to KcalSync. Calories an
 - The data is only on your device. It is not sent to us or to third parties and is not part of the device backup.
 - The widget does not show names or profile pictures of household members.
 - If you switch the switch off, the data in the widget is deleted. The same happens with **Delete all app data** and **Delete account**.
+
+## 15. What can the training area do?
+
+It suggests a training plan that fits your goal, your days and your equipment, or you build one yourself. During a workout you enter weight and repetitions and see what you managed last time.
+
+- You switch it on in the **settings** under **Your focus**. Before that, the app asks for your consent.
+- Your training data is stored only on your device.
+- The plans are general suggestions and do not replace advice from a doctor or a trainer. If you have complaints or injuries or are pregnant, talk to a doctor first, and stop if you feel pain.
+
+## 16. Can KcalSync take over workouts from my watch?
+
+Yes, if your watch passes them on to **Health Connect** (Android) or **Apple Health** (iPhone). In the training area, tap **Connect watch** and allow access. The app then shows you the workouts of the last seven days, and you decide for each one whether to add it. KcalSync only reads and does not write anything to these services.
