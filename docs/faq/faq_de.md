@@ -39,7 +39,10 @@ Du erreichst unseren Support jederzeit über die **Feedback-Funktion in den Eins
 
 ## 6. Wie kann ich mein Premium-Abo verwalten oder kündigen?
 
-Dein Premium-Abonnement wird direkt über den Google Play Store verwaltet. Öffne im Google Play Store den Bereich **„Abonnements“**, um dein Abo jederzeit zu ändern oder zu kündigen.
+Dein Premium-Abonnement verwaltest du dort, wo du es abgeschlossen hast. Du kannst es dort jederzeit ändern oder kündigen:
+
+- **Android:** im Google Play Store unter **„Abonnements“**
+- **iPhone:** in den Einstellungen unter deiner Apple-ID und **„Abonnements“**
 
 **Kostenloses Probeabo:** Das Probeabo läuft über Google Play bzw. den Apple App Store. Dauer und Preis danach zeigt dir der Store vor dem Abschluss an. Wenn du nicht möchtest, dass es in das bezahlte Abo übergeht, kündigst du vor Ablauf des Probezeitraums: bei Android im Play Store unter **„Abonnements“**, auf dem iPhone in den Einstellungen unter deiner Apple-ID und **„Abonnements“**. Ob du teilnehmen darfst, entscheidet Google bzw. Apple; dafür muss in deinem Konto eine Zahlungsmethode hinterlegt sein.
 
@@ -53,7 +56,7 @@ Geteilt werden im Familienmodus:
 - die gemeinsamen **Rezepte**
 - dein **Anzeigename** und dein **Profilbild**, damit die anderen Mitglieder sehen, wer wer ist
 
-Teilst du ein Produkt oder ein Rezept zusätzlich mit der **Community**, ist dieser Beitrag für alle Nutzer der App sichtbar – nicht nur für deinen Haushalt. Als Urheber erscheint dabei allein dein Anzeigename, ersatzweise „Anonym“. Bei Produkten kommt deine Stadt dazu, wenn du sie im Profil eingetragen hast, damit andere Preise aus ihrer Gegend finden. Eine Postleitzahl brauchen wir nicht. Ob du etwas mit der Community teilst, entscheidest du bei jedem Beitrag selbst.
+Teilst du ein Produkt oder ein Rezept zusätzlich mit der **Community**, ist dieser Beitrag für alle Nutzer der App sichtbar – nicht nur für deinen Haushalt. Als Urheber erscheint dabei allein dein Anzeigename, ersatzweise „Anonym“. Bei Produkten kommt deine Stadt dazu, wenn du sie im Profil eingetragen hast, damit andere Preise aus ihrer Gegend finden. Eine Postleitzahl brauchen wir nicht. Ob du ein Rezept teilst, entscheidest du bei jedem Rezept selbst. Bei Artikeln in deinen Läden kommt es auf die Version an: Bis einschließlich 2.3.4 lädt die App neue und geänderte Artikel beim Start von selbst in die Community hoch. In späteren Versionen geschieht das erst, wenn du auf die Wolke am Artikel tippst oder den Abgleich startest.
 
 ## 8. Kann ich Lebensmittel auch per Barcode scannen?
 
