@@ -39,7 +39,10 @@ You can contact our support team anytime using the **Feedback** option in the ap
 
 ## 6. How can I manage or cancel my Premium subscription?
 
-Your Premium subscription is managed directly through the Google Play Store. Open the **"Subscriptions"** section in Google Play to change or cancel your subscription at any time.
+You manage your Premium subscription where you took it out. You can change or cancel it there at any time:
+
+- **Android:** in the Google Play Store under **“Subscriptions”**
+- **iPhone:** in Settings under your Apple ID and **“Subscriptions”**
 
 **Free trial subscription:** The trial runs through Google Play or the Apple App Store. The store shows you the duration and the price afterwards before you subscribe. If you do not want it to turn into the paid subscription, cancel before the trial period ends: on Android in the Play Store under **“Subscriptions”**, on iPhone in Settings under your Apple ID and **“Subscriptions”**. Google or Apple decides whether you can take part; a payment method must be stored in your account.
 
@@ -53,7 +56,7 @@ What is shared in Family Mode:
 - the shared **recipes**
 - your **display name** and your **profile picture**, so the other members can tell who is who
 
-If you additionally share a product or a recipe with the **community**, that contribution is visible to all users of the app – not only to your household. The only author information shown is your display name, or "Anonym" where none is set. For products, your city is added if you have entered one in your profile, so that others can find prices from their area. We do not need a postal code. You decide for each contribution whether to share it with the community.
+If you additionally share a product or a recipe with the **community**, that contribution is visible to all users of the app – not only to your household. The only author information shown is your display name, or "Anonym" where none is set. For products, your city is added if you have entered one in your profile, so that others can find prices from their area. We do not need a postal code. You decide for each recipe whether to share it. For items in your stores it depends on the version: up to and including 2.3.4, the app uploads new and changed items to the community automatically when it starts. In later versions this only happens when you tap the cloud next to the item or start the sync.
 
 
 ## 8. Can I scan food products using a barcode?
