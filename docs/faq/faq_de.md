@@ -105,15 +105,17 @@ Prüfe in den iPhone-Einstellungen, ob die iCloud-Sicherung eingeschaltet ist. W
 
 ## 13. Wie bekomme ich ein Widget auf meinen Startbildschirm?
 
-Widgets gibt es derzeit für **Android**: **Kalorien** (übrige Kalorien und Makros), **Einkauf** (offene Einträge mit Preisen und Wochenbudget) und **Kalorien und Einkauf** in einem.
+Widgets gibt es für **Android** und ab Version 2.4.5 auch für das **iPhone**: **Kalorien** (übrige Kalorien und Makros), **Einkauf** (offene Einträge mit Preisen und Wochenbudget) und **Kalorien und Einkauf** in einem.
 
 1. Öffne in KcalSync die **Einstellungen**, dort den Block **Widgets**, und schalte **Kalorien-Widget**, **Einkaufs-Widget** und/oder **Kombi-Widget** ein, oder alle drei zusammen mit **Alle Widgets**. Die App fragt nach, weil die Angaben danach auf deinem Startbildschirm stehen.
-2. Halte auf dem Startbildschirm eine freie Stelle gedrückt und wähle **Widgets**, dann **KcalSync**.
-3. Wähle das Widget und ziehe es an der Ecke auf die Größe, die du möchtest. Das Kombi-Widget zeigt ab Android 12 mehr, wenn du es größer ziehst.
+2. Halte auf dem Startbildschirm eine freie Stelle gedrückt. **Android:** Wähle **Widgets** und dann **KcalSync**. **iPhone:** Tippe oben auf **Bearbeiten** und **Widget hinzufügen** (oder auf **+**) und suche **KcalSync**.
+3. Auf Android ziehst du das Widget an der Ecke auf die Größe, die du möchtest. Das Kombi-Widget zeigt ab Android 12 mehr, wenn du es größer ziehst.
 
 **Gut zu wissen**
 
-- Ist der Schalter in den Einstellungen aus, zeigt das Widget nur einen Hinweis und keine Zahlen.
+- Ab Version 2.4.5 haben die Widgets **Knöpfe**, zum Beispiel **Sprechen**, Barcode, Foto und Kassenbon. Ein Tipp führt gleich ans Ziel, bei **Sprechen** hört die App sofort zu. Dafür braucht sie das Mikrofon und deine Einwilligung für die KI-Funktionen.
+- Ist der Schalter in den Einstellungen aus, zeigt das Widget keine Zahlen, nur einen Hinweis. Die Knöpfe gehen trotzdem.
+- Ab Version 2.4.5 können alle Widgets auch deine **Schritte** und dein Schrittziel zeigen. Schalte dafür **Schritte in den Widgets** ein; der Schalter erscheint, sobald ein Widget an ist. Die Zahl kommt nach, wenn du KcalSync öffnest. In sehr kleinen Widgets fehlt sie.
 - Ein **Strich** statt der Kalorien heißt: Es ist ein neuer Tag. Öffne KcalSync, dann stehen die heutigen Zahlen wieder da.
 - Das Einkaufs-Widget zeigt die **Uhrzeit des letzten Stands**. Was andere in deinem Haushalt ändern, kommt erst an, wenn KcalSync läuft.
 - **Verplant** im Budget sind die offenen Einträge und der Korb zusammen. Verglichen wird mit deinem Wochenbudget. Das zeigt nicht, was du diese Woche schon ausgegeben hast. Einträge ohne Preis zählen nicht mit.
@@ -121,9 +123,9 @@ Widgets gibt es derzeit für **Android**: **Kalorien** (übrige Kalorien und Mak
 
 ## 14. Wer kann die Zahlen im Widget sehen?
 
-Jeder, der auf dein Handy schaut, auch ohne Anmeldung in KcalSync. Kalorien und Makros sind Gesundheitsdaten, und die Einkaufsliste mit Preisen und Budget sagt etwas über deinen Haushalt. Darum sind die Widgets **standardmäßig ohne Zahlen** und du schaltest sie selbst ein.
+Jeder, der auf dein Handy schaut, auch ohne Anmeldung in KcalSync. Kalorien, Makros und Schritte sind Gesundheitsdaten, und die Einkaufsliste mit Preisen und Budget sagt etwas über deinen Haushalt. Darum sind die Widgets **standardmäßig ohne Zahlen** und du schaltest sie selbst ein.
 
-- Die Angaben liegen nur auf deinem Gerät. Sie gehen nicht an uns oder an Dritte und sind nicht Teil der Gerätesicherung.
+- Die Angaben liegen nur auf deinem Gerät. Sie gehen nicht an uns oder an Dritte. Auf Android sind sie nicht Teil der Gerätesicherung; auf dem iPhone können sie, wie die übrigen Daten der App, in deiner Gerätesicherung stehen, nur die Schritte nicht.
 - Namen und Profilbilder von Haushaltsmitgliedern zeigt das Widget nicht.
 - Wenn du den Schalter ausschaltest, werden die Angaben im Widget gelöscht. Dasselbe passiert bei **Alle App-Daten löschen** und **Konto löschen**.
 
