@@ -32,13 +32,14 @@ Wir bearbeiten deine Anfrage unverzüglich, spätestens innerhalb eines Monats (
 
 Möchtest du dein Konto behalten, aber neu anfangen, geht das teilweise: in der App unter **Einstellungen → Gefahrenzone → Alle App-Daten löschen**.
 
-Dieser Vorgang wirkt **nur auf dem Gerät**, auf dem du ihn auslöst. Endgültig gelöscht werden dein Ernährungstagebuch, deine Aktivitäten, dein Gewichtsverlauf, deine Trainingsdaten, die Summen deiner Einkäufe, dein Profil mit Alter, Gewicht, Größe und Geschlecht, deine Speisekammer, die Laden-Produkte, die du auf diesem Gerät erfasst hast, und deine Einstellungen — diese Daten liegen ausschließlich auf dem Gerät. Hast du ein Laden-Produkt mit der Community geteilt, bleibt diese geteilte Kopie bestehen (siehe unten). War auf dem Gerät schon ein anderes Konto angemeldet, werden auch dessen zur Seite gelegte Daten gelöscht.
+Dieser Vorgang wirkt **nur auf dem Gerät**, auf dem du ihn auslöst. Endgültig gelöscht werden dein Ernährungstagebuch, deine Aktivitäten, dein Gewichtsverlauf, deine Trainingsdaten, die Summen deiner Einkäufe, dein Profil mit Alter, Gewicht, Größe und Geschlecht, dein Wochenplan samt deinen Angaben dazu, deine Speisekammer, die Laden-Produkte, die du auf diesem Gerät erfasst hast, und deine Einstellungen — diese Daten liegen ausschließlich auf dem Gerät. Hast du ein Laden-Produkt mit der Community geteilt, bleibt diese geteilte Kopie bestehen (siehe unten). War auf dem Gerät schon ein anderes Konto angemeldet, werden auch dessen zur Seite gelegte Daten gelöscht.
 
 Möchtest du nur deine Trainingsdaten löschen, widerrufe in den **Einstellungen** unter **Datenschutz & Einwilligungen** die Einwilligung für das Training.
 
 Nicht gelöscht werden:
 
 -   **Einkaufslisten und Rezepte.** Sie gehören dem gesamten Haushalt und liegen in der Cloud. Sie erscheinen nach kurzer Zeit wieder, weil die App sie von dort nachlädt. Das ist Absicht: sonst würde ein einzelnes Gerät die Listen aller Haushaltsmitglieder entfernen.
+-   **Ein Wochenplan, den du mit dem Haushalt teilst.** Er liegt in der Cloud und bleibt dort, auch für die anderen Mitglieder. Soll er auch dort weg, tippe vorher im Wochenplan auf „Teilen beenden“ oder lösche den Plan.
 -   **Dein Anzeigename, deine Stadt** und dein **Premium-Status**. Sie liegen in der Cloud und werden beim nächsten Laden wiederhergestellt.
 -   **Dein Konto, deine Anmeldung und deine Haushaltszugehörigkeit.**
 -   **Deine Beiträge in der Community und dein Profilbild.**
@@ -54,17 +55,19 @@ Die auf dem Gerät gelöschten Daten lassen sich nicht zurückholen. Hast du die
 - Dein Ernährungstagebuch mit allen erfassten Mahlzeiten und Nährwerten (nur auf deinem Gerät)
 - Deine Aktivitäten und deine Trainingsdaten: Pläne, Trainings und Notizen (nur auf deinem Gerät)
 - Die Summen deiner Einkäufe und die Liste deiner gelöschten Laden-Artikel (nur auf deinem Gerät)
+- Dein Wochenplan samt deinen Angaben dazu, auch zu Allergien (nur auf deinem Gerät)
+- Ein Wochenplan, den du mit dem Haushalt geteilt hast (Cloud)
 - Deine Vorratsdaten (nur auf deinem Gerät)
 - Der Zeitpunkt deiner letzten Nutzung, dein Premium-Freischaltvermerk und die Zähler und Vermerke zu deinem Konto (KI-Nutzung, Rückmeldungen, Meldungen, Aktionscodes, Willkommens-E-Mail, Zuordnung deines Kaufnachweises, Nachweise deiner Einwilligungen)
 - Deine Mitgliedschaft im Haushalt
 
-**Wo diese Daten liegen.** Konto, Profil, Haushaltszugehörigkeit und der Premium-Vermerk liegen in der Cloud; die löschen wir in jedem Fall. Dein Ernährungstagebuch, deine Aktivitäten, dein Gewichtsverlauf, deine Trainingsdaten, die Summen deiner Einkäufe, dein Profil mit Alter, Gewicht, Größe und Geschlecht, deine Speisekammer und deine Einstellungen liegen dagegen allein auf deinem Gerät. Löschst du dein Konto **in der App**, werden sie dabei mitentfernt. Bittest du uns **per E-Mail** um die Löschung, können wir sie nicht erreichen – sie bleiben auf deinem Gerät, bis du die App deinstallierst.
+**Wo diese Daten liegen.** Konto, Profil, Haushaltszugehörigkeit, der Premium-Vermerk und ein von dir mit dem Haushalt geteilter Wochenplan liegen in der Cloud; die löschen wir in jedem Fall. Dein Ernährungstagebuch, deine Aktivitäten, dein Gewichtsverlauf, deine Trainingsdaten, die Summen deiner Einkäufe, dein Profil mit Alter, Gewicht, Größe und Geschlecht, dein Wochenplan samt deinen Angaben dazu, deine Speisekammer und deine Einstellungen liegen dagegen allein auf deinem Gerät. Löschst du dein Konto **in der App**, werden sie dabei mitentfernt. Bittest du uns **per E-Mail** um die Löschung, können wir sie nicht erreichen – sie bleiben auf deinem Gerät, bis du die App deinstallierst.
 
 ### Was mit deinem Haushalt passiert
 
-Gehörst du zu einem Haushalt, wird deine Mitgliedschaft entfernt. Die gemeinsamen Daten — die Einkaufsliste und die Rezepte der Familie — bleiben für die übrigen Mitglieder erhalten. Deine Einträge in der Einkaufsliste bleiben dabei stehen, verlieren aber deinen Namen, deine Kennung und den Link zu deinem Profilbild. Warst du der Verwalter des Haushalts, wird diese Rolle automatisch an ein anderes Mitglied übergeben.
+Gehörst du zu einem Haushalt, wird deine Mitgliedschaft entfernt. Die gemeinsamen Daten — die Einkaufsliste und die Rezepte der Familie — bleiben für die übrigen Mitglieder erhalten. Deine Einträge in der Einkaufsliste bleiben dabei stehen, verlieren aber deinen Namen, deine Kennung und den Link zu deinem Profilbild. Einen Wochenplan, den du mit dem Haushalt geteilt hast, löschen wir auch für die anderen Mitglieder. Warst du der Verwalter des Haushalts, wird diese Rolle automatisch an ein anderes Mitglied übergeben.
 
-Warst du das **letzte** Mitglied, wird der Haushalt samt seiner gemeinsamen Daten (Einkaufsliste, Rezepte) gelöscht.
+Warst du das **letzte** Mitglied, wird der Haushalt samt seiner gemeinsamen Daten (Einkaufsliste, Rezepte, geteilter Wochenplan) gelöscht.
 
 ### Was für andere erhalten bleibt
 
